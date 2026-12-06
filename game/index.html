@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Starlight Salvage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="space" width="1280" height="800"></canvas>
+
+  <header id="hud-top">
+    <div id="hud-title">STARLIGHT <span>SALVAGE</span></div>
+    <div id="hud-clock" title="Expedition time left">⏱ 6:00</div>
+    <div class="meter"><label>FUEL</label><div class="bar"><div id="fuel-fill"></div></div><b id="fuel-num">100</b></div>
+    <div class="meter"><label>SALVAGE</label><div class="salvage" id="salvage-num">0 ⬡</div></div>
+    <div class="meter"><label>HULL</label><div class="bar"><div id="hull-fill"></div></div><b id="hull-num">100</b></div>
+  </header>
+
+  <aside id="hud-log">
+    <h2>DISCOVERY LOG</h2>
+    <ol id="log-list"></ol>
+    <p id="log-empty">No discoveries yet. Fly to a site and press E to scan it.</p>
+  </aside>
+
+  <div id="hud-target"></div>
+  <div id="hud-banner"></div>
+
+  <footer id="hud-help">WASD / ARROWS thrust &nbsp;·&nbsp; CLICK a planet to autopilot &nbsp;·&nbsp; E scan when in range &nbsp;·&nbsp; Dock at Lantern Station to refuel</footer>
+
+  <section id="screen-title" class="screen">
+    <h1>STARLIGHT<br>SALVAGE</h1>
+    <p class="tag">Six uncharted sites. One tank of fuel. A hold to fill.</p>
+    <div class="howto">
+      <h3>HOW TO FLY</h3>
+      <p><b>WASD / arrows</b> — fire thrusters (burns fuel)</p>
+      <p><b>Click a planet</b> — autopilot flies you there</p>
+      <p><b>E</b> — scan a site in range to claim its salvage</p>
+      <p><b>Lantern Station</b> — dock to refuel, free of charge</p>
+      <p>Survey all six sites before the 6:00 clock runs out.</p>
+    </div>
+    <p class="cta">CLICK OR PRESS ENTER TO LAUNCH</p>
+  </section>
+
+  <section id="screen-end" class="screen hidden">
+    <h1 id="end-head">EXPEDITION COMPLETE</h1>
+    <p class="tag" id="end-sub">The belt remembers every run.</p>
+    <dl id="end-stats"></dl>
+    <p id="end-rank"></p>
+    <p class="cta">PRESS R TO FLY AGAIN</p>
+  </section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
